@@ -6,7 +6,7 @@
 - 🎓 **Certificaciones:** AWS Academy (Cloud & Security Foundations) · Cisco (Data Science & Cybersecurity)
 - 🔗 **Contacto:** [LinkedIn](https://www.linkedin.com/in/gustavo-hernandez-bernal-4ba62b359) · `hernandez.bernal.gustavo47@gmail.com`
 
-### Tecnologías
+###
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
